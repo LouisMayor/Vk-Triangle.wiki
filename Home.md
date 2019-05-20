@@ -1,3 +1,5 @@
+### **Warning: Currently project is only x86, will need to make some changes to support x64**
+
 Resources:
 
 [Vk-Generator](https://github.com/LouisMayor/Vk-Generator)
